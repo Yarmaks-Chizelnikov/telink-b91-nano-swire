@@ -1,8 +1,8 @@
 # Telink B91 DIY SWIRE Unbricker — Arduino Nano (3.3V) + CH341A
 
-Unbrick a **ZUOYA GMK87** (or other **Telink B91 / TLSR9518 / MILLER EP5890** RISC-V boards with internal SPI flash) using a **$2 Arduino Nano (ATmega328P)** and a **CH341A** USB-UART adapter — **no Telink Burning EVK and no IC test hooks required**.
+Unbrick and flash a **ZUOYA GMK87** (or other **Telink B91 / TLSR9518 / MILLER EP5890** RISC-V boards with internal SPI flash) using an **Arduino Nano (ATmega328P)** and a **CH341A** USB-UART adapter — **no Telink Burning EVK or IC test hooks required**.
 
-Tested live on a hard-bricked **ZUOYA GMK87** (`PCB 2024-01-16-V06`, `U6 = MILLER EP5890` QFN-56, internal **Puya `P25Q80H` 1 MB** SiP Flash, `JEDEC = 856014`) — flashed all 36 sectors (143,604 bytes) byte-for-byte over a single hand-held `SWS` wire and brought USB, 2.4G dongle, BT, OLED, and VIA back to 100% life.
+Tested live on a **ZUOYA GMK87** (`PCB 2024-01-16-V06`, `U6 = MILLER EP5890` QFN-56, internal **Puya `P25Q80H` 1 MB** SiP Flash, `JEDEC = 856014`) after a failed firmware experiment — flashed all 36 sectors (143,604 bytes) byte-for-byte over a single `SWS` wire and restored USB, 2.4G dongle, BT, OLED, and VIA.
 
 > Companion recovery tool for [gmk87-custom-firmware](https://github.com/Yarmaks-Chizelnikov/gmk87-custom-firmware).
 
