@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+*.elf
+*.bin
+.b91_flash_state.json

@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 520" width="1120" height="520" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+  <defs>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#f59e0b"/>
+    </marker>
+    <marker id="arr-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#34d399"/>
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1120" height="520" rx="14" fill="#0d1117"/>
+  <rect x="8" y="8" width="1104" height="504" rx="10" fill="none" stroke="#21262d" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="36" y="44" fill="#f0f6fc" font-size="20" font-weight="700">Telink B91 DIY SWIRE Programmer — 3.3V Arduino Nano + CH341A Wiring</text>
+  <text x="36" y="66" fill="#8b949e" font-size="12.5">Hardware-verified unbrick setup for ZUOYA GMK87 (PCB 2024-01-16-V06 · MILLER EP5890 QFN-56 · Puya P25Q80H 1MB)</text>
+
+  <!-- MODULE 1: CH341A -->
+  <rect x="36" y="102" width="240" height="270" rx="10" fill="#161b22" stroke="#30363d" stroke-width="2"/>
+  <rect x="36" y="102" width="240" height="38" rx="10" fill="#1f6feb" fill-opacity="0.22"/>
+  <text x="156" y="126" text-anchor="middle" fill="#79c0ff" font-size="14" font-weight="700">CH341A (UART / 3.3V)</text>
+  <text x="156" y="158" text-anchor="middle" fill="#8b949e" font-size="11">Plugged into PC USB</text>
+  <text x="156" y="174" text-anchor="middle" fill="#8b949e" font-size="11">/dev/ttyUSB0 @ 57600</text>
+  <rect x="56" y="186" width="200" height="24" rx="5" fill="#1f2937" stroke="#38bdf8" stroke-width="1"/>
+  <text x="156" y="202" text-anchor="middle" fill="#bae6fd" font-size="11" font-weight="600">Jumper: SERIAL / UART mode</text>
+
+  <!-- CH341A Pins -->
+  <g font-size="12" font-weight="700">
+    <rect x="194" y="226" width="82" height="24" rx="4" fill="#450a0a" stroke="#ef4444"/>
+    <text x="235" y="242" text-anchor="middle" fill="#fca5a5">3V3</text>
+
+    <rect x="194" y="260" width="82" height="24" rx="4" fill="#1e293b" stroke="#94a3b8"/>
+    <text x="235" y="276" text-anchor="middle" fill="#e2e8f0">GND</text>
+
+    <rect x="194" y="294" width="82" height="24" rx="4" fill="#082f49" stroke="#38bdf8"/>
+    <text x="235" y="310" text-anchor="middle" fill="#7dd3fc">TXD</text>
+
+    <rect x="194" y="328" width="82" height="24" rx="4" fill="#064e3b" stroke="#34d399"/>
+    <text x="235" y="344" text-anchor="middle" fill="#6ee7b7">RXD</text>
+  </g>
+
+  <!-- MODULE 2: ARDUINO NANO -->
+  <rect x="406" y="102" width="288" height="270" rx="10" fill="#161b22" stroke="#30363d" stroke-width="2"/>
+  <rect x="406" y="102" width="288" height="38" rx="10" fill="#8957e5" fill-opacity="0.25"/>
+  <text x="550" y="126" text-anchor="middle" fill="#d2a8ff" font-size="14" font-weight="700">Arduino Nano (ATmega328P)</text>
+  <text x="550" y="158" text-anchor="middle" fill="#8b949e" font-size="11">16 MHz running at 3.3V VCC</text>
+  <text x="550" y="174" text-anchor="middle" fill="#8b949e" font-size="11">Firmware: firmware/nano_swire.hex</text>
+
+  <!-- Warning badge inside Nano -->
+  <rect x="424" y="186" width="252" height="24" rx="5" fill="#450a0a" stroke="#f87171" stroke-width="1"/>
+  <text x="550" y="202" text-anchor="middle" fill="#fecaca" font-size="11" font-weight="700">DO NOT PLUG NANO MINI-USB!</text>
+
+  <!-- Nano Left Pins -->
+  <g font-size="12" font-weight="700">
+    <rect x="406" y="226" width="76" height="24" rx="4" fill="#450a0a" stroke="#ef4444"/>
+    <text x="444" y="242" text-anchor="middle" fill="#fca5a5">+5V (VCC)</text>
+
+    <rect x="406" y="260" width="76" height="24" rx="4" fill="#1e293b" stroke="#94a3b8"/>
+    <text x="444" y="276" text-anchor="middle" fill="#e2e8f0">GND</text>
+
+    <rect x="406" y="294" width="76" height="24" rx="4" fill="#082f49" stroke="#38bdf8"/>
+    <text x="444" y="310" text-anchor="middle" fill="#7dd3fc">RX0</text>
+
+    <rect x="406" y="328" width="76" height="24" rx="4" fill="#064e3b" stroke="#34d399"/>
+    <text x="444" y="344" text-anchor="middle" fill="#6ee7b7">TX1</text>
+  </g>
+
+  <!-- Nano Right Pins -->
+  <g font-size="12" font-weight="700">
+    <rect x="614" y="244" width="80" height="28" rx="4" fill="#451a03" stroke="#f59e0b" stroke-width="1.5"/>
+    <text x="654" y="262" text-anchor="middle" fill="#fcd34d">D2 (PD2)</text>
+
+    <rect x="614" y="298" width="80" height="28" rx="4" fill="#1e293b" stroke="#94a3b8"/>
+    <text x="654" y="316" text-anchor="middle" fill="#e2e8f0">GND</text>
+  </g>
+
+  <!-- MODULE 3: ZUOYA GMK87 PCB -->
+  <rect x="816" y="102" width="268" height="270" rx="10" fill="#161b22" stroke="#f59e0b" stroke-width="2"/>
+  <rect x="816" y="102" width="268" height="38" rx="10" fill="#d97706" fill-opacity="0.22"/>
+  <text x="950" y="126" text-anchor="middle" fill="#fcd34d" font-size="14" font-weight="700">ZUOYA GMK87 PCB</text>
+  <text x="950" y="158" text-anchor="middle" fill="#8b949e" font-size="11">MCU U6: MILLER EP5890 (Telink B91)</text>
+  <text x="950" y="174" text-anchor="middle" fill="#8b949e" font-size="11">Internal Flash: Puya P25Q80H 1MB</text>
+
+  <rect x="832" y="186" width="236" height="24" rx="5" fill="#052e16" stroke="#22c55e" stroke-width="1"/>
+  <text x="950" y="202" text-anchor="middle" fill="#86efac" font-size="11" font-weight="700">Battery ON · Keyboard USB Unplugged</text>
+
+  <!-- GMK87 Target Pads -->
+  <g font-size="11.5" font-weight="700">
+    <rect x="816" y="238" width="246" height="40" rx="5" fill="#451a03" stroke="#f59e0b" stroke-width="1.5"/>
+    <text x="939" y="255" text-anchor="middle" fill="#fde68a">U6 Pin 7 (PA7 / SWS)</text>
+    <text x="939" y="271" text-anchor="middle" fill="#f59e0b" font-size="10.5">or Large Oval Tinned Pad above U6</text>
+
+    <rect x="816" y="298" width="160" height="28" rx="5" fill="#1e293b" stroke="#94a3b8"/>
+    <text x="896" y="316" text-anchor="middle" fill="#e2e8f0">PCB GND (Soldered)</text>
+  </g>
+
+  <!-- WIRES: CH341A -> NANO -->
+  <!-- 3V3 -> +5V -->
+  <path d="M 276 238 L 406 238" fill="none" stroke="#ef4444" stroke-width="3"/>
+  <text x="341" y="232" text-anchor="middle" fill="#fca5a5" font-size="10.5" font-weight="700">3.3V power</text>
+
+  <!-- GND -> GND -->
+  <path d="M 276 272 L 406 272" fill="none" stroke="#94a3b8" stroke-width="3"/>
+  <text x="341" y="266" text-anchor="middle" fill="#cbd5e1" font-size="10.5">common GND</text>
+
+  <!-- TXD -> RX0 -->
+  <path d="M 276 306 L 402 306" fill="none" stroke="#38bdf8" stroke-width="2.8" marker-end="url(#arr-cyan)"/>
+  <text x="341" y="300" text-anchor="middle" fill="#7dd3fc" font-size="10.5">crossed</text>
+
+  <!-- RXD <- TX1 -->
+  <path d="M 406 340 L 280 340" fill="none" stroke="#34d399" stroke-width="2.8" marker-end="url(#arr-green)"/>
+  <text x="341" y="334" text-anchor="middle" fill="#6ee7b7" font-size="10.5">crossed</text>
+
+  <!-- WIRES: NANO -> GMK87 -->
+  <!-- D2 <-> SWS -->
+  <path d="M 694 258 L 812 258" fill="none" stroke="#f59e0b" stroke-width="3.2" marker-end="url(#arr-amber)"/>
+  <text x="754" y="248" text-anchor="middle" fill="#fcd34d" font-size="11" font-weight="700">SWIRE 1.5 Mbps</text>
+  <text x="754" y="274" text-anchor="middle" fill="#fbbf24" font-size="10">single wire (3.3V)</text>
+
+  <!-- GND -> PCB GND -->
+  <path d="M 694 312 L 816 312" fill="none" stroke="#94a3b8" stroke-width="3"/>
+  <text x="755" y="305" text-anchor="middle" fill="#cbd5e1" font-size="10.5">GND (must share!)</text>
+
+  <!-- BOTTOM EXPLANATION BOXES -->
+  <rect x="36" y="394" width="340" height="98" rx="8" fill="#161b22" stroke="#30363d"/>
+  <text x="52" y="416" fill="#79c0ff" font-size="12.5" font-weight="700">Why power Arduino Nano at 3.3V?</text>
+  <text x="52" y="436" fill="#c9d1d9" font-size="11">1. Telink B91 I/O is 3.3V — 5V can damage SWS.</text>
+  <text x="52" y="454" fill="#c9d1d9" font-size="11">2. At 5V, ATmega328P V_IH is 3.0V (misses 3.3V).</text>
+  <text x="52" y="472" fill="#c9d1d9" font-size="11">3. At 3.3V, V_IH drops to 1.98V &amp; TX is 3.3V!</text>
+
+  <rect x="392" y="394" width="336" height="98" rx="8" fill="#161b22" stroke="#30363d"/>
+  <text x="408" y="416" fill="#d2a8ff" font-size="12.5" font-weight="700">5.33 MHz Unrolled-ASM Logic Analyzer</text>
+  <text x="408" y="436" fill="#c9d1d9" font-size="11">• B91 SWS responds at ~1.5 Mbps (0-bit ≈ 210ns).</text>
+  <text x="408" y="454" fill="#c9d1d9" font-size="11">• C polling loops miss 210ns pulses completely.</text>
+  <text x="408" y="472" fill="#c9d1d9" font-size="11">• 160x unrolled PIND reads sample @ 187.5ns!</text>
+
+  <rect x="744" y="394" width="340" height="98" rx="8" fill="#161b22" stroke="#30363d"/>
+  <text x="760" y="416" fill="#86efac" font-size="12.5" font-weight="700">After Flash Completes (100%)</text>
+  <text x="760" y="436" fill="#c9d1d9" font-size="11">1. Remove D2 probe from Pin 7 / oval pad.</text>
+  <text x="760" y="454" fill="#c9d1d9" font-size="11">2. Power-cycle GMK87 (replug battery) to exit</text>
+  <text x="760" y="472" fill="#c9d1d9" font-size="11">   CPU STOP, then plug Type-C into PC!</text>
+</svg>
